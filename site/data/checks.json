@@ -37,12 +37,12 @@
  },
  {
   "check_id": "entries_days_complete",
-  "checked_at": "2026-11-12T06:26:22.021843",
+  "checked_at": "2026-12-02T21:31:47.635307",
   "detail": "",
   "detail_scope": "",
   "fail": 0,
-  "pass": 22,
-  "results": 22,
+  "pass": 23,
+  "results": 23,
   "status": "pass",
   "target_table": "silver.crz_entries",
   "warn": 0
