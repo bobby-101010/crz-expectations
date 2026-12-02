@@ -1,13 +1,13 @@
 {
  "calibration": {
-  "held": 0,
-  "mean_confidence": null,
+  "held": 2,
+  "mean_confidence": 80.0,
   "prospective": 7,
-  "scored": 0
+  "scored": 2
  },
- "generated_at": "2026-11-12T06:27:14.582922+00:00",
- "registry_commit": "3a53f61",
+ "generated_at": "2026-12-02T21:32:28.617691+00:00",
+ "registry_commit": "767eb53",
  "repo_url": "https://github.com/bobby-101010/crz-expectations",
- "run_id": "1b99abae1fa040aca34d016789a57bb2",
- "scored_at": "2026-11-12T06:26:54.346606"
+ "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
+ "scored_at": "2026-12-02T21:32:09.286999"
 }

@@ -52,14 +52,14 @@
   "filters": {},
   "id": "prospective-crz-entries-2026-11-08-week",
   "metric": "crz_entries",
-  "observed": null,
+  "observed": -3.1622971116347154,
   "origin": "prospective",
   "recorded": "2026-11-11",
   "reported_outcome": null,
   "statement": "In the week of November 8 to 14, 2026, about 4% fewer vehicles will enter the Congestion Relief Zone than in the matching week of 2025.",
   "unit": "percent",
-  "verdict": "pending",
-  "verdict_note": "data is loaded through 2026-10-31",
+  "verdict": "held",
+  "verdict_note": null,
   "window": [
    "2026-11-08",
    "2026-11-14"
@@ -194,7 +194,7 @@
   "statement": "Private cars, pickups and vans entering the zone in November 2026 will be about 7 to 8% below November 2025.",
   "unit": "percent",
   "verdict": "pending",
-  "verdict_note": "data is loaded through 2026-10-31",
+  "verdict_note": "data is loaded through 2026-11-21",
   "window": [
    "2026-11-01",
    "2026-11-28"
@@ -229,7 +229,7 @@
   "statement": "Taxis and for-hire vehicles entering the zone in November 2026 will be roughly flat to slightly up on November 2025.",
   "unit": "percent",
   "verdict": "pending",
-  "verdict_note": "data is loaded through 2026-10-31",
+  "verdict_note": "data is loaded through 2026-11-21",
   "window": [
    "2026-11-01",
    "2026-11-28"
@@ -251,14 +251,14 @@
   "filters": {},
   "id": "prospective-crz-entries-2026-11-15-week-normal",
   "metric": "crz_entries",
-  "observed": null,
+  "observed": 71.42857142857143,
   "origin": "prospective",
   "recorded": "2026-11-11",
   "reported_outcome": null,
   "statement": "The week of November 15 to 21, 2026 will look like a normal week, with 3 to 6 of its 7 days of zone entries inside their usual range.",
   "unit": "percent_of_days",
-  "verdict": "pending",
-  "verdict_note": "data is loaded through 2026-10-31",
+  "verdict": "held",
+  "verdict_note": null,
   "window": [
    "2026-11-15",
    "2026-11-21"

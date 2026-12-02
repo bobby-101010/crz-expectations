@@ -7,7 +7,7 @@
   "gap": 4637079.109999999,
   "gap_rank": 1,
   "observed_value": 34782942.0,
-  "run_id": "1b99abae1fa040aca34d016789a57bb2",
+  "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
   "share_of_gap": 4.241750236121139,
   "slice_value": "yellow"
  },
@@ -19,7 +19,7 @@
   "gap": -3543879.6400000006,
   "gap_rank": 2,
   "observed_value": 79511551.0,
-  "run_id": "1b99abae1fa040aca34d016789a57bb2",
+  "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
   "share_of_gap": -3.241750236121139,
   "slice_value": "fhvhv"
  },
@@ -31,7 +31,7 @@
   "gap": 665511.9624999985,
   "gap_rank": 1,
   "observed_value": 34454649.0,
-  "run_id": "1b99abae1fa040aca34d016789a57bb2",
+  "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
   "share_of_gap": 0.6087745016012508,
   "slice_value": "pickup_in"
  },
@@ -43,7 +43,7 @@
   "gap": 276390.27249999717,
   "gap_rank": 2,
   "observed_value": 26096698.0,
-  "run_id": "1b99abae1fa040aca34d016789a57bb2",
+  "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
   "share_of_gap": 0.2528269360576971,
   "slice_value": "dropoff_in"
  },
@@ -55,9 +55,105 @@
   "gap": 151297.2349999994,
   "gap_rank": 3,
   "observed_value": 53743146.0,
-  "run_id": "1b99abae1fa040aca34d016789a57bb2",
+  "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
   "share_of_gap": 0.13839856234105208,
   "slice_value": "both_in"
+ },
+ {
+  "comparison_value": 354941.0,
+  "dimension": "detection_group",
+  "expectation_id": "prospective-crz-entries-2026-11-08-week",
+  "expected_value": 339856.0075,
+  "gap": 20167.992499999993,
+  "gap_rank": 1,
+  "observed_value": 360024.0,
+  "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
+  "share_of_gap": 0.5246018403730281,
+  "slice_value": "FDR Drive at 60th St"
+ },
+ {
+  "comparison_value": 313228.0,
+  "dimension": "detection_group",
+  "expectation_id": "prospective-crz-entries-2026-11-08-week",
+  "expected_value": 299915.81,
+  "gap": -15929.809999999998,
+  "gap_rank": 2,
+  "observed_value": 283986.0,
+  "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
+  "share_of_gap": -0.4143599142449438,
+  "slice_value": "Lincoln Tunnel"
+ },
+ {
+  "comparison_value": 321022.0,
+  "dimension": "detection_group",
+  "expectation_id": "prospective-crz-entries-2026-11-08-week",
+  "expected_value": 307378.565,
+  "gap": 14130.434999999998,
+  "gap_rank": 3,
+  "observed_value": 321509.0,
+  "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
+  "share_of_gap": 0.3675552837631932,
+  "slice_value": "West Side Highway at 60th St"
+ },
+ {
+  "comparison_value": 831944.0,
+  "dimension": "time_period",
+  "expectation_id": "prospective-crz-entries-2026-11-08-week",
+  "expected_value": 796586.38,
+  "gap": 20048.619999999995,
+  "gap_rank": 1,
+  "observed_value": 816635.0,
+  "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
+  "share_of_gap": 0.5214967701390975,
+  "slice_value": "Overnight"
+ },
+ {
+  "comparison_value": 2702512.0,
+  "dimension": "time_period",
+  "expectation_id": "prospective-crz-entries-2026-11-08-week",
+  "expected_value": 2587655.24,
+  "gap": 18395.759999999776,
+  "gap_rank": 2,
+  "observed_value": 2606051.0,
+  "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
+  "share_of_gap": 0.47850322986090255,
+  "slice_value": "Peak"
+ },
+ {
+  "comparison_value": 1399507.0,
+  "dimension": "vehicle_class",
+  "expectation_id": "prospective-crz-entries-2026-11-08-week",
+  "expected_value": 1340027.9525000001,
+  "gap": 62924.04749999987,
+  "gap_rank": 1,
+  "observed_value": 1402952.0,
+  "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
+  "share_of_gap": 1.6367554243299056,
+  "slice_value": "tlc_taxi_fhv"
+ },
+ {
+  "comparison_value": 1944514.0,
+  "dimension": "vehicle_class",
+  "expectation_id": "prospective-crz-entries-2026-11-08-week",
+  "expected_value": 1861872.155,
+  "gap": -47402.15500000003,
+  "gap_rank": 2,
+  "observed_value": 1814470.0,
+  "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
+  "share_of_gap": -1.2330060986807494,
+  "slice_value": "cars_pickups_vans"
+ },
+ {
+  "comparison_value": 121757.0,
+  "dimension": "vehicle_class",
+  "expectation_id": "prospective-crz-entries-2026-11-08-week",
+  "expected_value": 116582.3275,
+  "gap": 12563.6725,
+  "gap_rank": 3,
+  "observed_value": 129146.0,
+  "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
+  "share_of_gap": 0.32680127758595806,
+  "slice_value": "single_unit_trucks"
  },
  {
   "comparison_value": 15606006.0,
@@ -67,7 +163,7 @@
   "gap": 2058044.2939999998,
   "gap_rank": 1,
   "observed_value": 16899356.0,
-  "run_id": "1b99abae1fa040aca34d016789a57bb2",
+  "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
   "share_of_gap": 76.32217135092681,
   "slice_value": "HV0005"
  },
@@ -79,7 +175,7 @@
   "gap": -2031079.071999997,
   "gap_rank": 2,
   "observed_value": 42017027.0,
-  "run_id": "1b99abae1fa040aca34d016789a57bb2",
+  "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
   "share_of_gap": -75.32217135092681,
   "slice_value": "HV0003"
  },
@@ -91,7 +187,7 @@
   "gap": -623801.0079999976,
   "gap_rank": 1,
   "observed_value": 25315112.0,
-  "run_id": "1b99abae1fa040aca34d016789a57bb2",
+  "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
   "share_of_gap": -23.133538748538076,
   "slice_value": "both_in"
  },
@@ -103,7 +199,7 @@
   "gap": 593025.7919999994,
   "gap_rank": 2,
   "observed_value": 19478562.0,
-  "run_id": "1b99abae1fa040aca34d016789a57bb2",
+  "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
   "share_of_gap": 21.992245863947886,
   "slice_value": "pickup_in"
  },
@@ -115,7 +211,7 @@
   "gap": 57740.43800000101,
   "gap_rank": 3,
   "observed_value": 14122709.0,
-  "run_id": "1b99abae1fa040aca34d016789a57bb2",
+  "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
   "share_of_gap": 2.1412928845901913,
   "slice_value": "dropoff_in"
  },
@@ -127,7 +223,7 @@
   "gap": -3533646.2629999965,
   "gap_rank": 1,
   "observed_value": 58916383.0,
-  "run_id": "1b99abae1fa040aca34d016789a57bb2",
+  "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
   "share_of_gap": 74.82612857526154,
   "slice_value": "fhvhv"
  },
@@ -139,7 +235,7 @@
   "gap": 3486421.4990000017,
   "gap_rank": 2,
   "observed_value": 25652955.0,
-  "run_id": "1b99abae1fa040aca34d016789a57bb2",
+  "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
   "share_of_gap": -73.82612857526154,
   "slice_value": "yellow"
  },
@@ -151,7 +247,7 @@
   "gap": -165065.16899999976,
   "gap_rank": 1,
   "observed_value": 40000781.0,
-  "run_id": "1b99abae1fa040aca34d016789a57bb2",
+  "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
   "share_of_gap": 3.4953095583496143,
   "slice_value": "both_in"
  },
@@ -163,7 +259,7 @@
   "gap": 143161.8900000006,
   "gap_rank": 2,
   "observed_value": 25258503.0,
-  "run_id": "1b99abae1fa040aca34d016789a57bb2",
+  "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
   "share_of_gap": -3.031500379758487,
   "slice_value": "pickup_in"
  },
@@ -175,7 +271,7 @@
   "gap": -25321.484999999404,
   "gap_rank": 3,
   "observed_value": 19310054.0,
-  "run_id": "1b99abae1fa040aca34d016789a57bb2",
+  "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
   "share_of_gap": 0.5361908214088729,
   "slice_value": "dropoff_in"
  },
@@ -187,7 +283,7 @@
   "gap": -117724.78800000064,
   "gap_rank": 1,
   "observed_value": 5779941.0,
-  "run_id": "1b99abae1fa040aca34d016789a57bb2",
+  "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
   "share_of_gap": 2.8490088190321656,
   "slice_value": "pickup_in"
  },
@@ -199,7 +295,7 @@
   "gap": 63912.58799999952,
   "gap_rank": 2,
   "observed_value": 5187345.0,
-  "run_id": "1b99abae1fa040aca34d016789a57bb2",
+  "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
   "share_of_gap": -1.5467220621299145,
   "slice_value": "dropoff_in"
  },
@@ -211,7 +307,7 @@
   "gap": 12490.88599999994,
   "gap_rank": 3,
   "observed_value": 14685669.0,
-  "run_id": "1b99abae1fa040aca34d016789a57bb2",
+  "run_id": "0581ae27bd354f5a81afd7f0a16db56d",
   "share_of_gap": -0.3022867569022511,
   "slice_value": "both_in"
  }
